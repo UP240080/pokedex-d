@@ -17,7 +17,7 @@ export default function Index() {
   };
   return (
     <View>
-      <Text>Gaby</Text>
+      <Text>Gaby Gonzalez</Text>
     </View>
   );
 }
